@@ -16,6 +16,9 @@ ondaero-core = { git = "https://github.com/ondaero/ondaero-core" }
 ondaero-assistant = { git = "https://github.com/ondaero/ondaero-core" }
 ```
 
+Отдельных выпусков у ядра нет: каждый продукт собирается с тем коммитом, который записан в его `Cargo.lock`. Нужен
+Rust 1.88 или новее. Отдельно ядро ставить не нужно.
+
 После правки здесь — `cargo update -p ondaero-core -p ondaero-assistant` в продукте.
 
 Проверки: `cargo test --release`.
